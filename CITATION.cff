@@ -4,6 +4,8 @@ title: "parag: version-bound authorization decision caching for permission-aware
 authors:
   - family-names: "Zerafat"
     given-names: "Romina"
+    affiliation: "Islamic Azad University of Shiraz"
 version: 0.2.0
 license: MIT
-# Add repository-code, doi and preferred-citation after publication.
+repository-code: "https://github.com/ATonyNoMontana/permission-aware-rag-epoch"
+# Add doi and preferred-citation after publication.
