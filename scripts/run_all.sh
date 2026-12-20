@@ -12,6 +12,7 @@ python experiments/exp05_policy_engine_latency.py
 python experiments/exp08_missed_bumps.py
 python experiments/exp09_mass_revocation.py
 python experiments/exp10_robustness.py
+python experiments/exp12_audit_selfheal.py
 python experiments/exp06_make_figures.py
 if [ "${RUN_LLM:-0}" -ge 1 ]; then
   pip install -e ".[qa]" -q
