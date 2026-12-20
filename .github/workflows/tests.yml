@@ -1,0 +1,14 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install numpy pandas matplotlib pytest
+      - run: pip install -e . --no-deps
+      - run: pytest -q
+      - run: python scripts/make_mock_history.py data/mock_history.csv
+      - run: python experiments/exp04_revocation_replay.py --synthetic --history data/mock_history.csv --n-rev 5

@@ -1,0 +1,203 @@
+{
+  "note": "Numbers reported in the manuscript draft; produced by the Colab runs that the experiments/ scripts reproduce. Re-running will differ slightly with seeds and hardware.",
+  "revocation_replay": {
+    "LIVE": {
+      "leaks": 0.0,
+      "leaks_ci": [
+        0.0,
+        0.0
+      ],
+      "with_leak": 0.0,
+      "calls": 40.131479166666665,
+      "calls_ci": [
+        38.29988541666667,
+        41.89771718750001
+      ]
+    },
+    "TTL 1d": {
+      "leaks": 22.233333333333334,
+      "leaks_ci": [
+        19.249583333333334,
+        25.500624999999996
+      ],
+      "with_leak": 0.85,
+      "calls": 24.55498958333333,
+      "calls_ci": [
+        23.665704166666664,
+        25.421790104166668
+      ]
+    },
+    "TTL 7d": {
+      "leaks": 285.39166666666665,
+      "leaks_ci": [
+        251.35583333333332,
+        321.129375
+      ],
+      "with_leak": 0.85,
+      "calls": 9.910812499999999,
+      "calls_ci": [
+        9.703046875,
+        10.11447109375
+      ]
+    },
+    "TTL 30d": {
+      "leaks": 294.53333333333336,
+      "leaks_ci": [
+        259.22395833333337,
+        331.55541666666664
+      ],
+      "with_leak": 0.85,
+      "calls": 8.888187499999999,
+      "calls_ci": [
+        8.74333046875,
+        9.026463802083335
+      ]
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "leaks_ci": [
+        0.0,
+        0.0
+      ],
+      "with_leak": 0.0,
+      "calls": 15.467125,
+      "calls_ci": [
+        14.8912046875,
+        16.056678385416667
+      ]
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "leaks_ci": [
+        0.0,
+        0.0
+      ],
+      "with_leak": 0.0,
+      "calls": 10.24121875,
+      "calls_ci": [
+        10.095436979166667,
+        10.378480208333333
+      ]
+    },
+    "n_revocations": 120,
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "leaks_ci": [
+        0.0,
+        0.0
+      ],
+      "with_leak": 0.0,
+      "calls": 30.346927083333334,
+      "calls_ci": [
+        29.14581640625,
+        31.48085703125
+      ]
+    }
+  },
+  "sensitivity_query_rate": {
+    "10": {
+      "LIVE": 19.2,
+      "TTL 1d": 18.5,
+      "TTL 7d": 14.9,
+      "TTL 30d": 9.4,
+      "EPOCH-G": 16.0,
+      "EPOCH-U": 7.2
+    },
+    "100": {
+      "LIVE": 19.6,
+      "TTL 1d": 14.0,
+      "TTL 7d": 6.2,
+      "TTL 30d": 5.8,
+      "EPOCH-G": 9.7,
+      "EPOCH-U": 6.8
+    },
+    "1000": {
+      "LIVE": 19.6,
+      "TTL 1d": 5.8,
+      "TTL 7d": 5.8,
+      "TTL 30d": 5.8,
+      "EPOCH-G": 7.9,
+      "EPOCH-U": 6.8
+    }
+  },
+  "simulated_profiles": {
+    "0.25|B0 (base paper)": {
+      "calls": 5.0,
+      "leaks": 0,
+      "recall": 0.714,
+      "underfill": 0.91
+    },
+    "0.25|LIVE fill-to-k": {
+      "calls": 19.3,
+      "leaks": 0,
+      "recall": 0.795,
+      "underfill": 0.05
+    },
+    "0.25|TTL T=600": {
+      "calls": 7.4,
+      "leaks": 0.081,
+      "recall": 0.751,
+      "underfill": 0.06
+    },
+    "0.25|EPOCH-G": {
+      "calls": 7.6,
+      "leaks": 0,
+      "recall": 0.795,
+      "underfill": 0.05
+    },
+    "0.5|B0 (base paper)": {
+      "calls": 5.0,
+      "leaks": 0,
+      "recall": 0.708,
+      "underfill": 0.82
+    },
+    "0.5|LIVE fill-to-k": {
+      "calls": 13.5,
+      "leaks": 0,
+      "recall": 0.764,
+      "underfill": 0.02
+    },
+    "0.5|TTL T=600": {
+      "calls": 6.5,
+      "leaks": 0.081,
+      "recall": 0.74,
+      "underfill": 0.02
+    },
+    "0.5|EPOCH-G": {
+      "calls": 7.1,
+      "leaks": 0,
+      "recall": 0.764,
+      "underfill": 0.02
+    },
+    "0.75|B0 (base paper)": {
+      "calls": 5.0,
+      "leaks": 0,
+      "recall": 0.718,
+      "underfill": 0.7
+    },
+    "0.75|LIVE fill-to-k": {
+      "calls": 9.4,
+      "leaks": 0,
+      "recall": 0.751,
+      "underfill": 0.01
+    },
+    "0.75|TTL T=600": {
+      "calls": 5.6,
+      "leaks": 0.085,
+      "recall": 0.739,
+      "underfill": 0.01
+    },
+    "0.75|EPOCH-G": {
+      "calls": 6.6,
+      "leaks": 0,
+      "recall": 0.751,
+      "underfill": 0.01
+    }
+  },
+  "policy_engine_latency": {
+    "engine": "Casbin",
+    "decision_us": 61406.0,
+    "policy_rules": "about 20000"
+  },
+  "mass_revocation_note": "see results/mass_revocation.json (exp09, 40 offboarded users)"
+}

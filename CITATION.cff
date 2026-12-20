@@ -1,10 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated paper."
-title: "Version-Bound Authorization Decision Caching for Permission-Aware Retrieval-Augmented Generation"
-type: software
+message: "If you use this software, please cite the accompanying paper."
+title: "parag: version-bound authorization decision caching for permission-aware RAG"
 authors:
   - family-names: "Zerafat"
     given-names: "Romina"
-    affiliation: "Islamic Azad University of Shiraz"
-repository-code: "https://github.com/ATonyNoMontana/permission-aware-rag-epoch"
+version: 0.2.0
 license: MIT
+# Add repository-code, doi and preferred-citation after publication.

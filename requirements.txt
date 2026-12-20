@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+pytest
+# corpus building (exp01) and optional QA experiment
+datasets
+sentence-transformers
+scikit-learn
+torch
+transformers
+accelerate
+# optional local policy engine for exp05
+casbin

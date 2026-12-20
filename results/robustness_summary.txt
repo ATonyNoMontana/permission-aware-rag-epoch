@@ -1,0 +1,136 @@
+===== robustness_g10.json
+pos=0.5 seed=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 36.9
+  TTL 1d   leaks 36.1  with_leak 0.85  calls 22.9
+  TTL 7d   leaks 434.0  with_leak 0.85  calls 9.5
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 28.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 17.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+pos=0.5 mean over seeds
+  LIVE     leaks 0.0  with_leak 0.00  calls 36.9
+  TTL 1d   leaks 36.1  with_leak 0.85  calls 22.9
+  TTL 7d   leaks 434.0  with_leak 0.85  calls 9.5
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 28.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 17.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+k=3 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 34.0
+  TTL 1d   leaks 23.9  with_leak 0.85  calls 21.3
+  TTL 7d   leaks 280.1  with_leak 0.85  calls 8.9
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 26.1
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 16.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 9.7
+k=10 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 40.8
+  TTL 1d   leaks 57.4  with_leak 0.85  calls 25.0
+  TTL 7d   leaks 750.0  with_leak 0.85  calls 10.1
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 30.6
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 18.6
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.8
+k=5 batch=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 36.9
+  TTL 1d   leaks 36.1  with_leak 0.85  calls 22.9
+  TTL 7d   leaks 434.0  with_leak 0.85  calls 9.5
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 28.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 17.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+k=5 batch=10
+  LIVE     leaks 0.0  with_leak 0.00  calls 36.9
+  TTL 1d   leaks 36.1  with_leak 0.85  calls 22.9
+  TTL 7d   leaks 434.0  with_leak 0.85  calls 9.5
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 28.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 17.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+===== robustness_g50.json
+pos=0.5 seed=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 41.1
+  TTL 1d   leaks 16.4  with_leak 0.95  calls 25.3
+  TTL 7d   leaks 199.6  with_leak 0.95  calls 10.2
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 33.8
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.0
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.4
+pos=0.5 mean over seeds
+  LIVE     leaks 0.0  with_leak 0.00  calls 41.1
+  TTL 1d   leaks 16.4  with_leak 0.95  calls 25.3
+  TTL 7d   leaks 199.6  with_leak 0.95  calls 10.2
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 33.8
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.0
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.4
+k=3 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 37.7
+  TTL 1d   leaks 11.5  with_leak 0.93  calls 23.6
+  TTL 7d   leaks 132.2  with_leak 0.95  calls 9.8
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 31.3
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 14.3
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.0
+k=10 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 45.1
+  TTL 1d   leaks 23.3  with_leak 0.95  calls 27.1
+  TTL 7d   leaks 322.2  with_leak 0.95  calls 10.6
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 36.7
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.8
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.6
+k=5 batch=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 41.1
+  TTL 1d   leaks 16.4  with_leak 0.95  calls 25.3
+  TTL 7d   leaks 199.6  with_leak 0.95  calls 10.2
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 33.8
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.0
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.4
+k=5 batch=10
+  LIVE     leaks 0.0  with_leak 0.00  calls 41.1
+  TTL 1d   leaks 16.4  with_leak 0.95  calls 25.3
+  TTL 7d   leaks 199.6  with_leak 0.95  calls 10.2
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 33.8
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.0
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.4
+===== robustness_main.json
+pos=0.5 seed=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 40.3
+  TTL 1d   leaks 18.8  with_leak 0.80  calls 24.6
+  TTL 7d   leaks 221.5  with_leak 0.82  calls 9.9
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 29.9
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 14.7
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+pos=0.5 seed=2
+  LIVE     leaks 0.0  with_leak 0.00  calls 41.4
+  TTL 1d   leaks 19.8  with_leak 0.88  calls 25.2
+  TTL 7d   leaks 273.9  with_leak 0.88  calls 10.1
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 31.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.6
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.3
+pos=0.5 mean over seeds
+  LIVE     leaks 0.0  with_leak 0.00  calls 40.8
+  TTL 1d   leaks 19.3  with_leak 0.84  calls 24.9
+  TTL 7d   leaks 247.7  with_leak 0.85  calls 10.0
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 30.5
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.1
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+k=3 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 38.0
+  TTL 1d   leaks 12.7  with_leak 0.80  calls 23.4
+  TTL 7d   leaks 146.2  with_leak 0.82  calls 9.5
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 28.3
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 14.0
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 9.8
+k=10 batch=5
+  LIVE     leaks 0.0  with_leak 0.00  calls 43.3
+  TTL 1d   leaks 29.3  with_leak 0.82  calls 26.2
+  TTL 7d   leaks 366.4  with_leak 0.82  calls 10.4
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 32.0
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 15.6
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.6
+k=5 batch=1
+  LIVE     leaks 0.0  with_leak 0.00  calls 40.3
+  TTL 1d   leaks 18.8  with_leak 0.80  calls 24.6
+  TTL 7d   leaks 221.5  with_leak 0.82  calls 9.9
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 29.9
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 14.7
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
+k=5 batch=10
+  LIVE     leaks 0.0  with_leak 0.00  calls 40.3
+  TTL 1d   leaks 18.8  with_leak 0.80  calls 24.6
+  TTL 7d   leaks 221.5  with_leak 0.82  calls 9.9
+  EPOCH-S  leaks 0.0  with_leak 0.00  calls 29.9
+  EPOCH-G  leaks 0.0  with_leak 0.00  calls 14.7
+  EPOCH-U  leaks 0.0  with_leak 0.00  calls 10.2
