@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Full pipeline. Run from the repository root. exp01 needs a GPU for speed; the rest run on CPU.
+# LLM steps (need GPU + 'qa' extras): RUN_LLM=1 adds exp11 (B0 fidelity); RUN_LLM=2 also adds the optional exp07.
 set -euo pipefail
 pip install -e . -q
 pytest -q
@@ -12,3 +13,10 @@ python experiments/exp08_missed_bumps.py
 python experiments/exp09_mass_revocation.py
 python experiments/exp10_robustness.py
 python experiments/exp06_make_figures.py
+if [ "${RUN_LLM:-0}" -ge 1 ]; then
+  pip install -e ".[qa]" -q
+  python experiments/exp11_b0_fidelity.py
+fi
+if [ "${RUN_LLM:-0}" -ge 2 ]; then
+  python experiments/exp07_answer_quality.py
+fi

@@ -63,7 +63,7 @@ Mean IAM calls per query; every EPOCH variant leaks 0 documents in every setting
 | 50 groups, k = 5 | 33.8 | 15.0 | 10.4 | -56% | -69% |
 
 The fill batch size does not change the call counts, because calls are counted per candidate checked; it only changes the number of
-sequential rounds, so no batch-size claim is made. Removal positions 0.1 and 0.9 and a third seed were not run.
+sequential rounds, so no batch-size claim is made. The saved summary covers only the middle removal position and 2 seeds; `exp10_robustness.py` also supports removal positions 0.1 and 0.9 and a third seed (its defaults), but those runs are not part of the reported results.
 
 ### Fidelity of the B0 reproduction (exp11, Qwen2.5-3B, 300 questions)
 
@@ -109,7 +109,7 @@ pip install -e ".[corpus,plots,dev]"   # to build the HotpotQA corpus, plot, and
 ## Quick start (no downloads, a few seconds)
 
 ```bash
-pytest -q                                              # 56 tests
+pytest -q                                              # 69 tests
 python scripts/make_mock_history.py data/mock_history.csv
 python experiments/exp04_revocation_replay.py --synthetic --history data/mock_history.csv --n-rev 5
 ```
@@ -134,7 +134,7 @@ python experiments/exp04_revocation_replay.py --synthetic --history data/mock_hi
 | `exp10_robustness.py` | Seeds, removal position, k and batch-size sensitivity of the revocation replay | Robustness |
 | `exp11_b0_fidelity.py` | Trend check of B0 answer F1 against permission coverage (base paper Table 5) | Reproduction check |
 
-`scripts/run_all.sh` runs everything in order.
+`scripts/run_all.sh` runs the tests and every experiment in order. The two LLM-based scripts (`exp11`, `exp07`) need a GPU and the `qa` extras, so they run only with `RUN_LLM=1 bash scripts/run_all.sh`; `exp07` is optional and only with `RUN_LLM=2`.
 
 ## Related work and positioning
 
@@ -162,7 +162,7 @@ evaluation on real access-revocation logs (UCI Amazon Access Samples) with leaka
 
 ## License and citation
 
-MIT License (see `LICENSE`). Please cite the accompanying paper; `CITATION.cff` is a template to complete after publication.
+MIT License (see `LICENSE`). Please cite the accompanying paper; `CITATION.cff` will receive the DOI and the preferred citation after publication.
 
 ## Author
 
