@@ -105,6 +105,12 @@ The audit shrinks the number of leaked documents (by 89-98%) but not the share o
 
 At three removal positions, EPOCH-S/G/U leak 0 documents in all runs; EPOCH-G is -49.6 to -50.4% and EPOCH-U -66.3 to -67.5% in calls versus EPOCH-S (SD over seeds 1.4 and 0.6 points).
 
+### New: second dataset, mapping sensitivity, real authorization service
+
+* **SQuAD (800 questions, 658 paragraphs), 120 real revocations** (`results/revocation_replay_squad.json`): EPOCH-S/G/U leak 0; calls per query 12.5 / 3.3 / 1.9; a one-day TTL leaks 66.8 documents per revocation.
+* **20 random resource-to-group mappings** (`results/mapping_sensitivity_*.json`): EPOCH-G -51.4% (HotpotQA) and -73.4% (SQuAD), EPOCH-U -66.3% and -84.1% versus EPOCH-S, SD at most 0.9 points; no leak.
+* **OpenFGA over HTTP** (`results/openfga_latency.json`): 1.31 ms per check (local server); authorization time per query 52.5 ms (LIVE) vs 13.4 ms (EPOCH-U).
+
 ## Repository layout
 
 ```
