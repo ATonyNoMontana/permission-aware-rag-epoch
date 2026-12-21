@@ -4,7 +4,7 @@ import pandas as pd
 from parag import replay_history, bootstrap_ci
 
 p = base_parser(__doc__); p.add_argument("--n-rev", type=int, default=120); p.add_argument("--qpd", type=int, default=100)
-p.add_argument("--seed", type=int, default=1)
+p.add_argument("--seed", type=int, default=1); p.add_argument("--out", default="revocation_replay.json")
 a = p.parse_args(); c = get_corpus(a); H = AccessHistory(a.history, n_groups=c.n_groups)
 span = c.n_queries / a.qpd
 rem = H.events[~H.events["add"]].sample(frac=1.0, random_state=a.seed)
@@ -30,4 +30,4 @@ for lab, _, _ in meths:
     print(f"  {lab:8s} leaks/revocation {L[:,0].mean():7.2f} [{lk[0]:.1f},{lk[1]:.1f}] | with leak {np.mean(L[:,0]>0):4.0%}"
           f" | calls/query {L[:,1].mean():5.1f} [{cl[0]:.1f},{cl[1]:.1f}]")
 out["n_revocations"] = used
-save_json("revocation_replay.json", out)
+save_json(a.out, out)

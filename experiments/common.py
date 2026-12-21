@@ -2,7 +2,7 @@
 import argparse, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 import numpy as np
-from parag import load_corpus, synthetic_corpus, build_hotpotqa_corpus, save_corpus, AccessHistory
+from parag import load_corpus, synthetic_corpus, build_hotpotqa_corpus, build_squad_corpus, save_corpus, AccessHistory
 
 RESULTS = os.path.join(os.path.dirname(__file__), "..", "results")
 

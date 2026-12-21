@@ -55,6 +55,30 @@ def build_hotpotqa_corpus(n_questions: int = 800, n_groups: int = 20, n_candidat
     return Corpus(docs, questions, grp, rank, gold, n_groups)
 
 
+def build_squad_corpus(n_questions: int = 800, n_groups: int = 20, n_candidates: int = 50, seed: int = 1,
+                       embed_model: str = "sentence-transformers/all-MiniLM-L6-v2", device: str | None = None) -> Corpus:
+    """Second dataset: SQuAD (validation) paragraphs as documents; gold = the paragraph that contains the answer."""
+    from datasets import load_dataset
+    from sentence_transformers import SentenceTransformer
+    from sklearn.cluster import KMeans
+    ds = load_dataset("rajpurkar/squad", split="validation").shuffle(seed=seed).select(range(n_questions))
+    docs, questions, seen, gold = [], [], {}, []
+    for ex in ds:
+        if ex["context"] not in seen:
+            seen[ex["context"]] = len(docs); docs.append(ex["context"])
+        questions.append(dict(q=ex["question"], a=ex["answers"]["text"][0], sup=[]))
+        gold.append([seen[ex["context"]]])
+    if device is None:
+        import torch
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+    emb = SentenceTransformer(embed_model, device=device)
+    E = emb.encode(docs, normalize_embeddings=True, batch_size=256, show_progress_bar=False).astype("float32")
+    grp = KMeans(n_groups, n_init=2, random_state=0).fit_predict(E)
+    Q = emb.encode([x["q"] for x in questions], normalize_embeddings=True).astype("float32")
+    rank = np.argsort(-(Q @ E.T), axis=1)[:, :n_candidates]
+    return Corpus(docs, questions, grp, rank, gold, n_groups)
+
+
 def synthetic_corpus(n_docs: int = 600, n_questions: int = 200, n_groups: int = 10,
                      n_candidates: int = 30, seed: int = 0) -> Corpus:
     """Small random corpus for tests and smoke runs (no ML dependencies)."""

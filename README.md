@@ -109,7 +109,7 @@ At three removal positions, EPOCH-S/G/U leak 0 documents in all runs; EPOCH-G is
 
 ```
 src/parag/        library: corpus, simulators (serve_query, simulate_profiles, replay_history), Amazon history loader
-experiments/      one script per experiment (exp01 ... exp11) plus common helpers
+experiments/      one script per experiment (exp01 ... exp14) plus common helpers
 tests/            safety invariants and exact-equivalence checks against the first exploratory implementation
 results/          reported numbers (reported_results.json) and outputs of fresh runs
 figures/          manuscript figures
@@ -153,6 +153,8 @@ python experiments/exp04_revocation_replay.py --synthetic --history data/mock_hi
 | `exp09_mass_revocation.py` | Offboarding stress test: one user loses every right at once | Results, stress test |
 | `exp10_robustness.py` | Seeds, removal position, k and batch-size sensitivity of the revocation replay | Robustness |
 | `exp12_audit_selfheal.py` | EPOCH-A: randomized audit that self-heals when version bumps are missed (new) | Extension |
+| `exp13_mapping_sensitivity.py` | 20 different resource-to-group mappings (semi-synthetic pairing), spread of the savings | Robustness |
+| `exp14_openfga_latency.py` | Check latency of a real authorization service (OpenFGA over HTTP); needs `openfga run` | Latency |
 | `exp11_b0_fidelity.py` | Trend check of B0 answer F1 against permission coverage (base paper Table 5) | Reproduction check |
 
 `scripts/run_all.sh` runs the tests and every experiment in order. The two LLM-based scripts (`exp11`, `exp07`) need a GPU and the `qa` extras, so they run only with `RUN_LLM=1 bash scripts/run_all.sh`; `exp07` is optional and only with `RUN_LLM=2`.
