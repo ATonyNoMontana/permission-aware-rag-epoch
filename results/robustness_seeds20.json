@@ -1,0 +1,2146 @@
+{
+  "pos=0.1 seed=1": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.64034375
+    },
+    "TTL 1d": {
+      "leaks": 20.8,
+      "with_leak": 0.8,
+      "calls": 25.172531250000002
+    },
+    "TTL 7d": {
+      "leaks": 212.2,
+      "with_leak": 0.8,
+      "calls": 10.0490625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.794624999999996
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.670125000000002
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.10540625
+    }
+  },
+  "pos=0.1 seed=2": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.64503125
+    },
+    "TTL 1d": {
+      "leaks": 26.3,
+      "with_leak": 0.85,
+      "calls": 25.710625
+    },
+    "TTL 7d": {
+      "leaks": 259.825,
+      "with_leak": 0.85,
+      "calls": 10.18509375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.061874999999997
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.58096875
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.21221875
+    }
+  },
+  "pos=0.1 seed=3": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.947375
+    },
+    "TTL 1d": {
+      "leaks": 24.275,
+      "with_leak": 0.8,
+      "calls": 25.81484375
+    },
+    "TTL 7d": {
+      "leaks": 240.325,
+      "with_leak": 0.8,
+      "calls": 10.2145625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.811343750000002
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.834
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.22771875
+    }
+  },
+  "pos=0.1 seed=4": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.5876875
+    },
+    "TTL 1d": {
+      "leaks": 29.825,
+      "with_leak": 0.825,
+      "calls": 25.608187500000003
+    },
+    "TTL 7d": {
+      "leaks": 281.225,
+      "with_leak": 0.825,
+      "calls": 10.14228125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.711249999999996
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.837437499999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.163625
+    }
+  },
+  "pos=0.1 seed=5": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.64509375
+    },
+    "TTL 1d": {
+      "leaks": 24.95,
+      "with_leak": 0.775,
+      "calls": 25.170406249999996
+    },
+    "TTL 7d": {
+      "leaks": 231.85,
+      "with_leak": 0.775,
+      "calls": 10.0448125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.49246875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.777687500000003
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.087375
+    }
+  },
+  "pos=0.1 seed=6": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 43.39325
+    },
+    "TTL 1d": {
+      "leaks": 28.725,
+      "with_leak": 0.85,
+      "calls": 26.04690625
+    },
+    "TTL 7d": {
+      "leaks": 272.175,
+      "with_leak": 0.85,
+      "calls": 10.250406250000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.992124999999998
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 16.09259375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.2588125
+    }
+  },
+  "pos=0.1 seed=7": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.5425625
+    },
+    "TTL 1d": {
+      "leaks": 26.5,
+      "with_leak": 0.85,
+      "calls": 24.681937499999997
+    },
+    "TTL 7d": {
+      "leaks": 246.85,
+      "with_leak": 0.85,
+      "calls": 9.958375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.013874999999995
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 16.243031249999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.081343749999998
+    }
+  },
+  "pos=0.1 seed=8": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.032625
+    },
+    "TTL 1d": {
+      "leaks": 23.55,
+      "with_leak": 0.725,
+      "calls": 24.28184375
+    },
+    "TTL 7d": {
+      "leaks": 227.25,
+      "with_leak": 0.75,
+      "calls": 9.8240625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.496625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.596281249999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.91421875
+    }
+  },
+  "pos=0.1 seed=9": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 43.543625
+    },
+    "TTL 1d": {
+      "leaks": 23.45,
+      "with_leak": 0.825,
+      "calls": 26.016624999999998
+    },
+    "TTL 7d": {
+      "leaks": 245.35,
+      "with_leak": 0.825,
+      "calls": 10.222
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.257187499999997
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.7585625
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.202281250000002
+    }
+  },
+  "pos=0.1 seed=10": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.37240625
+    },
+    "TTL 1d": {
+      "leaks": 28.425,
+      "with_leak": 0.9,
+      "calls": 25.461625
+    },
+    "TTL 7d": {
+      "leaks": 265.725,
+      "with_leak": 0.9,
+      "calls": 10.11046875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.141875000000006
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.47184375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.159625
+    }
+  },
+  "pos=0.1 seed=11": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.78459375
+    },
+    "TTL 1d": {
+      "leaks": 25.25,
+      "with_leak": 0.9,
+      "calls": 25.667156249999998
+    },
+    "TTL 7d": {
+      "leaks": 247.1,
+      "with_leak": 0.9,
+      "calls": 10.15821875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.746531249999997
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.745625
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.150843749999998
+    }
+  },
+  "pos=0.1 seed=12": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 43.15443749999999
+    },
+    "TTL 1d": {
+      "leaks": 24.3,
+      "with_leak": 0.8,
+      "calls": 25.84746875
+    },
+    "TTL 7d": {
+      "leaks": 238.925,
+      "with_leak": 0.8,
+      "calls": 10.187375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.795343749999994
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.660124999999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.183375
+    }
+  },
+  "pos=0.1 seed=13": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.80915625
+    },
+    "TTL 1d": {
+      "leaks": 24.55,
+      "with_leak": 0.825,
+      "calls": 25.773312499999996
+    },
+    "TTL 7d": {
+      "leaks": 245.4,
+      "with_leak": 0.825,
+      "calls": 10.20475
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 32.499
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.931156249999997
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.2238125
+    }
+  },
+  "pos=0.1 seed=14": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 44.140125
+    },
+    "TTL 1d": {
+      "leaks": 32.325,
+      "with_leak": 0.925,
+      "calls": 26.404125
+    },
+    "TTL 7d": {
+      "leaks": 315.825,
+      "with_leak": 0.925,
+      "calls": 10.319437500000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 32.68540624999999
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.962968749999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.325125
+    }
+  },
+  "pos=0.1 seed=15": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.9265
+    },
+    "TTL 1d": {
+      "leaks": 26.725,
+      "with_leak": 0.875,
+      "calls": 25.87175
+    },
+    "TTL 7d": {
+      "leaks": 259.175,
+      "with_leak": 0.875,
+      "calls": 10.21246875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.75446875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 16.0478125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.249593749999999
+    }
+  },
+  "pos=0.1 seed=16": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.217625
+    },
+    "TTL 1d": {
+      "leaks": 20.575,
+      "with_leak": 0.85,
+      "calls": 25.436625
+    },
+    "TTL 7d": {
+      "leaks": 211.0,
+      "with_leak": 0.85,
+      "calls": 10.116593750000002
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.142374999999998
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.661656249999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.15515625
+    }
+  },
+  "pos=0.1 seed=17": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.9074375
+    },
+    "TTL 1d": {
+      "leaks": 23.175,
+      "with_leak": 0.75,
+      "calls": 23.843031250000003
+    },
+    "TTL 7d": {
+      "leaks": 220.35,
+      "with_leak": 0.75,
+      "calls": 9.7600625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.127031250000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.794281250000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.90815625
+    }
+  },
+  "pos=0.1 seed=18": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.2536875
+    },
+    "TTL 1d": {
+      "leaks": 28.15,
+      "with_leak": 0.875,
+      "calls": 25.032999999999998
+    },
+    "TTL 7d": {
+      "leaks": 269.95,
+      "with_leak": 0.875,
+      "calls": 10.03403125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.647031250000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.38125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.11784375
+    }
+  },
+  "pos=0.1 seed=19": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.86828125
+    },
+    "TTL 1d": {
+      "leaks": 27.45,
+      "with_leak": 0.825,
+      "calls": 25.31809375
+    },
+    "TTL 7d": {
+      "leaks": 260.975,
+      "with_leak": 0.825,
+      "calls": 10.0791875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.125906249999996
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.645031249999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.155874999999998
+    }
+  },
+  "pos=0.1 seed=20": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 43.24278124999999
+    },
+    "TTL 1d": {
+      "leaks": 21.925,
+      "with_leak": 0.775,
+      "calls": 25.92653125
+    },
+    "TTL 7d": {
+      "leaks": 216.625,
+      "with_leak": 0.8,
+      "calls": 10.2276875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.274593749999998
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.249156249999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.19909375
+    }
+  },
+  "pos=0.1 mean over seeds": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.23273124999999
+    },
+    "TTL 1d": {
+      "leaks": 25.561249999999998,
+      "with_leak": 0.8299999999999998,
+      "calls": 25.454331250000003
+    },
+    "TTL 7d": {
+      "leaks": 248.40500000000003,
+      "with_leak": 0.8324999999999999,
+      "calls": 10.115046875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.278546875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.4970796875
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.154074999999999
+    }
+  },
+  "pos=0.5 seed=1": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.255562499999996
+    },
+    "TTL 1d": {
+      "leaks": 18.825,
+      "with_leak": 0.8,
+      "calls": 24.575125
+    },
+    "TTL 7d": {
+      "leaks": 221.475,
+      "with_leak": 0.825,
+      "calls": 9.89771875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.89109375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.6853125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.170562499999999
+    }
+  },
+  "pos=0.5 seed=2": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.443375
+    },
+    "TTL 1d": {
+      "leaks": 19.8,
+      "with_leak": 0.875,
+      "calls": 25.201375
+    },
+    "TTL 7d": {
+      "leaks": 273.925,
+      "with_leak": 0.875,
+      "calls": 10.059718749999998
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.02165625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.55753125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.31321875
+    }
+  },
+  "pos=0.5 seed=3": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.504312500000005
+    },
+    "TTL 1d": {
+      "leaks": 22.6,
+      "with_leak": 0.825,
+      "calls": 25.1793125
+    },
+    "TTL 7d": {
+      "leaks": 270.1,
+      "with_leak": 0.825,
+      "calls": 10.061031250000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.279812500000002
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.687999999999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.314125
+    }
+  },
+  "pos=0.5 seed=4": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.0865625
+    },
+    "TTL 1d": {
+      "leaks": 21.3,
+      "with_leak": 0.825,
+      "calls": 24.995656250000003
+    },
+    "TTL 7d": {
+      "leaks": 292.75,
+      "with_leak": 0.825,
+      "calls": 9.994625000000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.17215625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.73321875
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.28425
+    }
+  },
+  "pos=0.5 seed=5": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.62421875
+    },
+    "TTL 1d": {
+      "leaks": 18.7,
+      "with_leak": 0.8,
+      "calls": 24.74234375
+    },
+    "TTL 7d": {
+      "leaks": 255.575,
+      "with_leak": 0.8,
+      "calls": 9.960968750000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.887750000000004
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.087187499999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.20959375
+    }
+  },
+  "pos=0.5 seed=6": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.785906250000004
+    },
+    "TTL 1d": {
+      "leaks": 24.575,
+      "with_leak": 0.875,
+      "calls": 25.342843749999997
+    },
+    "TTL 7d": {
+      "leaks": 311.675,
+      "with_leak": 0.9,
+      "calls": 10.08278125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.066656250000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.890843749999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.33596875
+    }
+  },
+  "pos=0.5 seed=7": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.407375
+    },
+    "TTL 1d": {
+      "leaks": 20.75,
+      "with_leak": 0.85,
+      "calls": 24.21925
+    },
+    "TTL 7d": {
+      "leaks": 277.85,
+      "with_leak": 0.85,
+      "calls": 9.852968749999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.27040625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 16.1443125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.257406249999999
+    }
+  },
+  "pos=0.5 seed=8": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.138374999999996
+    },
+    "TTL 1d": {
+      "leaks": 20.8,
+      "with_leak": 0.775,
+      "calls": 23.95509375
+    },
+    "TTL 7d": {
+      "leaks": 250.45,
+      "with_leak": 0.775,
+      "calls": 9.760625000000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 28.683781250000003
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.631406249999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.062124999999998
+    }
+  },
+  "pos=0.5 seed=9": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.696625
+    },
+    "TTL 1d": {
+      "leaks": 22.025,
+      "with_leak": 0.825,
+      "calls": 25.18396875
+    },
+    "TTL 7d": {
+      "leaks": 290.275,
+      "with_leak": 0.85,
+      "calls": 10.007312500000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.8080625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.73390625
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.269031250000001
+    }
+  },
+  "pos=0.5 seed=10": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.294125
+    },
+    "TTL 1d": {
+      "leaks": 23.1,
+      "with_leak": 0.925,
+      "calls": 24.512468750000004
+    },
+    "TTL 7d": {
+      "leaks": 307.675,
+      "with_leak": 0.925,
+      "calls": 9.86565625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.037656250000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.257187499999997
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.25
+    }
+  },
+  "pos=0.5 seed=11": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.45325
+    },
+    "TTL 1d": {
+      "leaks": 19.5,
+      "with_leak": 0.9,
+      "calls": 25.114375000000003
+    },
+    "TTL 7d": {
+      "leaks": 274.65,
+      "with_leak": 0.9,
+      "calls": 10.035625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.859531249999996
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.51453125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.251531250000001
+    }
+  },
+  "pos=0.5 seed=12": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.766093749999996
+    },
+    "TTL 1d": {
+      "leaks": 21.375,
+      "with_leak": 0.825,
+      "calls": 25.30325
+    },
+    "TTL 7d": {
+      "leaks": 261.875,
+      "with_leak": 0.825,
+      "calls": 10.0696875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.4153125
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.5963125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.3049375
+    }
+  },
+  "pos=0.5 seed=13": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.96271875
+    },
+    "TTL 1d": {
+      "leaks": 23.225,
+      "with_leak": 0.875,
+      "calls": 24.93890625
+    },
+    "TTL 7d": {
+      "leaks": 287.375,
+      "with_leak": 0.875,
+      "calls": 9.986687499999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.36421875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 16.07584375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.314375000000002
+    }
+  },
+  "pos=0.5 seed=14": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.3760625
+    },
+    "TTL 1d": {
+      "leaks": 25.125,
+      "with_leak": 0.925,
+      "calls": 25.667531250000003
+    },
+    "TTL 7d": {
+      "leaks": 325.575,
+      "with_leak": 0.925,
+      "calls": 10.149437500000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.967437500000006
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.780562500000002
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.431375
+    }
+  },
+  "pos=0.5 seed=15": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.45896875
+    },
+    "TTL 1d": {
+      "leaks": 23.75,
+      "with_leak": 0.875,
+      "calls": 24.76221875
+    },
+    "TTL 7d": {
+      "leaks": 296.075,
+      "with_leak": 0.875,
+      "calls": 9.9639375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.662187500000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.599062500000002
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.28596875
+    }
+  },
+  "pos=0.5 seed=16": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.64325
+    },
+    "TTL 1d": {
+      "leaks": 22.825,
+      "with_leak": 0.875,
+      "calls": 24.76846875
+    },
+    "TTL 7d": {
+      "leaks": 284.45,
+      "with_leak": 0.875,
+      "calls": 9.94359375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.38965625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.623593749999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.258656249999998
+    }
+  },
+  "pos=0.5 seed=17": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 37.418625
+    },
+    "TTL 1d": {
+      "leaks": 19.275,
+      "with_leak": 0.775,
+      "calls": 23.19371875
+    },
+    "TTL 7d": {
+      "leaks": 252.225,
+      "with_leak": 0.775,
+      "calls": 9.601874999999998
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.25875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.6083125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.993625
+    }
+  },
+  "pos=0.5 seed=18": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.13778125
+    },
+    "TTL 1d": {
+      "leaks": 24.6,
+      "with_leak": 0.875,
+      "calls": 24.589625
+    },
+    "TTL 7d": {
+      "leaks": 303.775,
+      "with_leak": 0.9,
+      "calls": 9.91778125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.416312499999997
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.608062499999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.28634375
+    }
+  },
+  "pos=0.5 seed=19": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.3975625
+    },
+    "TTL 1d": {
+      "leaks": 19.825,
+      "with_leak": 0.825,
+      "calls": 24.68071875
+    },
+    "TTL 7d": {
+      "leaks": 281.275,
+      "with_leak": 0.825,
+      "calls": 9.933187499999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.540468750000002
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.390875
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.27628125
+    }
+  },
+  "pos=0.5 seed=20": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 42.49665625
+    },
+    "TTL 1d": {
+      "leaks": 17.775,
+      "with_leak": 0.825,
+      "calls": 25.64471875
+    },
+    "TTL 7d": {
+      "leaks": 234.85,
+      "with_leak": 0.825,
+      "calls": 10.1705
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.7785625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.487343749999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.31009375
+    }
+  },
+  "pos=0.5 mean over seeds": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.767370312500006
+    },
+    "TTL 1d": {
+      "leaks": 21.487499999999997,
+      "with_leak": 0.8474999999999999,
+      "calls": 24.828548437499997
+    },
+    "TTL 7d": {
+      "leaks": 277.69375,
+      "with_leak": 0.8525,
+      "calls": 9.9657859375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.638573437500003
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.434670312499998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.258973437500002
+    }
+  },
+  "pos=0.9 seed=1": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.14928125
+    },
+    "TTL 1d": {
+      "leaks": 16.5,
+      "with_leak": 0.825,
+      "calls": 24.089
+    },
+    "TTL 7d": {
+      "leaks": 50.15,
+      "with_leak": 0.825,
+      "calls": 9.848781249999998
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.524843750000002
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.3484375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.004843750000001
+    }
+  },
+  "pos=0.9 seed=2": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.075
+    },
+    "TTL 1d": {
+      "leaks": 20.9,
+      "with_leak": 0.875,
+      "calls": 24.5950625
+    },
+    "TTL 7d": {
+      "leaks": 65.875,
+      "with_leak": 0.875,
+      "calls": 9.996968749999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.10390625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.145406249999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.12415625
+    }
+  },
+  "pos=0.9 seed=3": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.19203125
+    },
+    "TTL 1d": {
+      "leaks": 20.775,
+      "with_leak": 0.85,
+      "calls": 24.6564375
+    },
+    "TTL 7d": {
+      "leaks": 60.55,
+      "with_leak": 0.85,
+      "calls": 10.017875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.590812500000006
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.120531250000003
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.140312499999999
+    }
+  },
+  "pos=0.9 seed=4": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.71146875
+    },
+    "TTL 1d": {
+      "leaks": 23.5,
+      "with_leak": 0.825,
+      "calls": 24.40834375
+    },
+    "TTL 7d": {
+      "leaks": 63.325,
+      "with_leak": 0.825,
+      "calls": 9.943999999999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.4275625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.229968750000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.140281250000001
+    }
+  },
+  "pos=0.9 seed=5": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.9489375
+    },
+    "TTL 1d": {
+      "leaks": 19.175,
+      "with_leak": 0.825,
+      "calls": 24.055062500000002
+    },
+    "TTL 7d": {
+      "leaks": 57.975,
+      "with_leak": 0.825,
+      "calls": 9.86453125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.930406249999997
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.776468749999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.0430625
+    }
+  },
+  "pos=0.9 seed=6": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.349125
+    },
+    "TTL 1d": {
+      "leaks": 24.25,
+      "with_leak": 0.9,
+      "calls": 24.754499999999997
+    },
+    "TTL 7d": {
+      "leaks": 72.7,
+      "with_leak": 0.9,
+      "calls": 10.028749999999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.576718749999998
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.499999999999996
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.1506875
+    }
+  },
+  "pos=0.9 seed=7": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.906375000000004
+    },
+    "TTL 1d": {
+      "leaks": 19.725,
+      "with_leak": 0.875,
+      "calls": 24.013375
+    },
+    "TTL 7d": {
+      "leaks": 57.675,
+      "with_leak": 0.875,
+      "calls": 9.876312500000001
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.122093749999998
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.6460625
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.07096875
+    }
+  },
+  "pos=0.9 seed=8": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.49840625
+    },
+    "TTL 1d": {
+      "leaks": 18.525,
+      "with_leak": 0.8,
+      "calls": 23.74790625
+    },
+    "TTL 7d": {
+      "leaks": 53.525,
+      "with_leak": 0.8,
+      "calls": 9.78009375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 28.243843750000003
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.619375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.927125
+    }
+  },
+  "pos=0.9 seed=9": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.863375000000005
+    },
+    "TTL 1d": {
+      "leaks": 23.9,
+      "with_leak": 0.875,
+      "calls": 24.889249999999997
+    },
+    "TTL 7d": {
+      "leaks": 69.975,
+      "with_leak": 0.9,
+      "calls": 10.046625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.615375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.66575
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.17409375
+    }
+  },
+  "pos=0.9 seed=10": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.29984375
+    },
+    "TTL 1d": {
+      "leaks": 24.85,
+      "with_leak": 0.925,
+      "calls": 24.165875
+    },
+    "TTL 7d": {
+      "leaks": 73.4,
+      "with_leak": 0.925,
+      "calls": 9.864156249999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.1645625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.721281249999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.085999999999999
+    }
+  },
+  "pos=0.9 seed=11": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.09621875
+    },
+    "TTL 1d": {
+      "leaks": 19.625,
+      "with_leak": 0.9,
+      "calls": 24.53678125
+    },
+    "TTL 7d": {
+      "leaks": 58.15,
+      "with_leak": 0.9,
+      "calls": 9.9725
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.93196875
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.028937500000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.072875
+    }
+  },
+  "pos=0.9 seed=12": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.55125
+    },
+    "TTL 1d": {
+      "leaks": 20.95,
+      "with_leak": 0.85,
+      "calls": 24.79828125
+    },
+    "TTL 7d": {
+      "leaks": 60.15,
+      "with_leak": 0.85,
+      "calls": 10.02509375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.802125
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.054906249999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.1725
+    }
+  },
+  "pos=0.9 seed=13": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.670218750000004
+    },
+    "TTL 1d": {
+      "leaks": 20.425,
+      "with_leak": 0.875,
+      "calls": 23.90921875
+    },
+    "TTL 7d": {
+      "leaks": 58.925,
+      "with_leak": 0.875,
+      "calls": 9.83203125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.974375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.35509375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.03590625
+    }
+  },
+  "pos=0.9 seed=14": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.6458125
+    },
+    "TTL 1d": {
+      "leaks": 23.9,
+      "with_leak": 0.925,
+      "calls": 24.92009375
+    },
+    "TTL 7d": {
+      "leaks": 67.125,
+      "with_leak": 0.925,
+      "calls": 10.0740625
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.730875000000005
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.293656249999998
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.2156875
+    }
+  },
+  "pos=0.9 seed=15": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.95434375
+    },
+    "TTL 1d": {
+      "leaks": 20.925,
+      "with_leak": 0.875,
+      "calls": 24.061312500000003
+    },
+    "TTL 7d": {
+      "leaks": 65.9,
+      "with_leak": 0.875,
+      "calls": 9.88159375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.58109375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.227031250000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.06559375
+    }
+  },
+  "pos=0.9 seed=16": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.9588125
+    },
+    "TTL 1d": {
+      "leaks": 19.4,
+      "with_leak": 0.9,
+      "calls": 24.54471875
+    },
+    "TTL 7d": {
+      "leaks": 65.5,
+      "with_leak": 0.9,
+      "calls": 9.996375
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.48178125
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.447093749999999
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.12025
+    }
+  },
+  "pos=0.9 seed=17": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 36.1885625
+    },
+    "TTL 1d": {
+      "leaks": 18.425,
+      "with_leak": 0.75,
+      "calls": 22.677625
+    },
+    "TTL 7d": {
+      "leaks": 56.525,
+      "with_leak": 0.775,
+      "calls": 9.550218749999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 28.37003125
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.25453125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.8211875
+    }
+  },
+  "pos=0.9 seed=18": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.48084375
+    },
+    "TTL 1d": {
+      "leaks": 26.4,
+      "with_leak": 0.9,
+      "calls": 24.41684375
+    },
+    "TTL 7d": {
+      "leaks": 71.075,
+      "with_leak": 0.925,
+      "calls": 9.96078125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.214125000000003
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.512562500000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.156375
+    }
+  },
+  "pos=0.9 seed=19": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.52312500000001
+    },
+    "TTL 1d": {
+      "leaks": 18.4,
+      "with_leak": 0.85,
+      "calls": 24.35346875
+    },
+    "TTL 7d": {
+      "leaks": 60.825,
+      "with_leak": 0.85,
+      "calls": 9.942499999999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.70390625
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.7833125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.1060625
+    }
+  },
+  "pos=0.9 seed=20": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 41.051625
+    },
+    "TTL 1d": {
+      "leaks": 17.85,
+      "with_leak": 0.8,
+      "calls": 25.04325
+    },
+    "TTL 7d": {
+      "leaks": 49.7,
+      "with_leak": 0.8,
+      "calls": 10.1041875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 30.703500000000002
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.0174375
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.158
+    }
+  },
+  "pos=0.9 mean over seeds": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 39.555732812500004
+    },
+    "TTL 1d": {
+      "leaks": 20.919999999999998,
+      "with_leak": 0.8600000000000001,
+      "calls": 24.3318203125
+    },
+    "TTL 7d": {
+      "leaks": 61.95125,
+      "with_leak": 0.8637500000000001,
+      "calls": 9.930371874999999
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.9396953125
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.0373921875
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.0892984375
+    }
+  },
+  "k=3 batch=5": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 38.00753125000001
+    },
+    "TTL 1d": {
+      "leaks": 12.65,
+      "with_leak": 0.8,
+      "calls": 23.372999999999998
+    },
+    "TTL 7d": {
+      "leaks": 146.2,
+      "with_leak": 0.825,
+      "calls": 9.50703125
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 28.349343750000003
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.0095
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 9.832875
+    }
+  },
+  "k=10 batch=5": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 43.2815
+    },
+    "TTL 1d": {
+      "leaks": 29.275,
+      "with_leak": 0.825,
+      "calls": 26.171000000000003
+    },
+    "TTL 7d": {
+      "leaks": 366.35,
+      "with_leak": 0.825,
+      "calls": 10.35821875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 31.98209375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 15.600312500000001
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.572375
+    }
+  },
+  "k=5 batch=1": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.255562499999996
+    },
+    "TTL 1d": {
+      "leaks": 18.825,
+      "with_leak": 0.8,
+      "calls": 24.575125
+    },
+    "TTL 7d": {
+      "leaks": 221.475,
+      "with_leak": 0.825,
+      "calls": 9.89771875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.89109375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.6853125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.170562499999999
+    }
+  },
+  "k=5 batch=10": {
+    "LIVE": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 40.255562499999996
+    },
+    "TTL 1d": {
+      "leaks": 18.825,
+      "with_leak": 0.8,
+      "calls": 24.575125
+    },
+    "TTL 7d": {
+      "leaks": 221.475,
+      "with_leak": 0.825,
+      "calls": 9.89771875
+    },
+    "EPOCH-S": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 29.89109375
+    },
+    "EPOCH-G": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 14.6853125
+    },
+    "EPOCH-U": {
+      "leaks": 0.0,
+      "with_leak": 0.0,
+      "calls": 10.170562499999999
+    }
+  }
+}

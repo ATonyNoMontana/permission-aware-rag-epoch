@@ -85,13 +85,25 @@ leaks more documents than EPOCH-G in this regime). Even then a one-day TTL leaks
 
 ![cost versus leakage](figures/fig1_cost_vs_leak.png)
 
-### New: EPOCH-A, a self-healing audit (extension, real-data results pending)
+### New: EPOCH-A, a self-healing audit (exp12; results from a full run on the real data)
 
 EPOCH-G's zero-leakage guarantee needs every permission change to bump its version (assumption A1). EPOCH-A keeps EPOCH-G and, with probability
 `rho` per cached *allow* hit, re-verifies that decision live; a mismatch proves a missed bump, so the group version is advanced and the whole group is
-invalidated. With correct bumps it is exactly as safe as EPOCH-G (tests), and with `rho = 0` it is identical to it. Under missed bumps the leak window
-becomes geometric in `rho` instead of unbounded. Only smoke tests on synthetic data have been run so far; run `exp12_audit_selfheal.py` on the real
-corpus and history to obtain reportable numbers.
+invalidated. With correct bumps it is as safe as EPOCH-G (tests); with `rho = 0` it is identical to it. Expected stale allows served per missed bump: (1 - rho) / rho.
+
+120 real revocations, mean leaked documents per revocation (`results/audit_selfheal.json`):
+
+| Bump probability | EPOCH-G | EPOCH-A rho=0.05 | rho=0.1 | rho=0.2 | extra calls at rho=0.1 |
+|---|---|---|---|---|---|
+| 0.95 | 6.86 | 0.57 | 0.39 | 0.17 | +0.4% |
+| 0.75 | 24.66 | 2.80 | 1.98 | 0.96 | +0.6% |
+| 0.50 | 54.95 | 6.04 | 3.62 | 1.57 | +1.0% |
+
+The audit shrinks the number of leaked documents (by 89-98%) but not the share of revocations with at least one leak, because the first stale allow is served before detection.
+
+### New: 20-seed replication (`results/robustness_seeds20.json`)
+
+At three removal positions, EPOCH-S/G/U leak 0 documents in all runs; EPOCH-G is -49.6 to -50.4% and EPOCH-U -66.3 to -67.5% in calls versus EPOCH-S (SD over seeds 1.4 and 0.6 points).
 
 ## Repository layout
 
@@ -140,7 +152,7 @@ python experiments/exp04_revocation_replay.py --synthetic --history data/mock_hi
 | `exp08_missed_bumps.py` | Fault injection: leakage when some changes fail to bump a version | Discussion, threats to validity |
 | `exp09_mass_revocation.py` | Offboarding stress test: one user loses every right at once | Results, stress test |
 | `exp10_robustness.py` | Seeds, removal position, k and batch-size sensitivity of the revocation replay | Robustness |
-| `exp12_audit_selfheal.py` | EPOCH-A: randomized audit that self-heals when version bumps are missed (new; real-data run pending) | Extension |
+| `exp12_audit_selfheal.py` | EPOCH-A: randomized audit that self-heals when version bumps are missed (new) | Extension |
 | `exp11_b0_fidelity.py` | Trend check of B0 answer F1 against permission coverage (base paper Table 5) | Reproduction check |
 
 `scripts/run_all.sh` runs the tests and every experiment in order. The two LLM-based scripts (`exp11`, `exp07`) need a GPU and the `qa` extras, so they run only with `RUN_LLM=1 bash scripts/run_all.sh`; `exp07` is optional and only with `RUN_LLM=2`.
